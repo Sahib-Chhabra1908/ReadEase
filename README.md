@@ -13,7 +13,7 @@ A free, open source browser extension that makes any web page easier to read, bu
 [![No tracking](https://img.shields.io/badge/tracking-none-1B2B3A.svg)](#privacy)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-1F7A74.svg)](CONTRIBUTING.md)
 
-[Website](https://sahib-chhabra1908.github.io/readease/) · [Install](#install) · [Features](#features) · [Roadmap](#roadmap) · [Contribute](#contributing)
+[Website](https://readease-green.vercel.app/) · [Install](#install) · [Features](#features) · [Roadmap](#roadmap) · [Contribute](#contributing)
 
 <img src="docs/before-after.gif" alt="The same article before and after ReadEase, with a slider moving between the two" width="760">
 <br><sub>The same article, before and after ReadEase.</sub>
