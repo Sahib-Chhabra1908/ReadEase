@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ReadEase</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>ReadEase</h1>
+    <label class="switch">
+      <input type="checkbox" id="enabled">
+      <span class="track" aria-hidden="true"></span>
+      <span class="sr">Turn ReadEase on or off</span>
+    </label>
+  </header>
+
+  <section class="preview" id="preview" aria-label="Preview of your settings">
+    <div class="band" id="band" aria-hidden="true"></div>
+    <p id="sample">Reading should not feel like work. Pick a font, loosen the spacing, and follow one line at a time.</p>
+  </section>
+
+  <fieldset>
+    <legend>Font</legend>
+    <div class="fonts" id="fonts"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Spacing</legend>
+    <div class="row">
+      <label for="letterSpacing">Letters</label>
+      <input type="range" id="letterSpacing" min="0" max="0.2" step="0.01">
+      <output id="letterSpacingOut" for="letterSpacing"></output>
+    </div>
+    <div class="row">
+      <label for="wordSpacing">Words</label>
+      <input type="range" id="wordSpacing" min="0" max="0.5" step="0.05">
+      <output id="wordSpacingOut" for="wordSpacing"></output>
+    </div>
+    <div class="row">
+      <label for="lineHeight">Lines</label>
+      <input type="range" id="lineHeight" min="1.2" max="2.4" step="0.1">
+      <output id="lineHeightOut" for="lineHeight"></output>
+    </div>
+    <div class="row">
+      <label for="maxWidth">Width</label>
+      <input type="range" id="maxWidth" min="40" max="100" step="5">
+      <output id="maxWidthOut" for="maxWidth"></output>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Colors</legend>
+    <div class="themes" id="themes"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Reading ruler</legend>
+    <div class="row toggle-row">
+      <label for="ruler">Follow my cursor (Alt+Shift+R)</label>
+      <label class="switch">
+        <input type="checkbox" id="ruler">
+        <span class="track" aria-hidden="true"></span>
+        <span class="sr">Turn the reading ruler on or off</span>
+      </label>
+    </div>
+    <div class="row">
+      <label for="rulerHeight">Height</label>
+      <input type="range" id="rulerHeight" min="24" max="120" step="4">
+      <output id="rulerHeightOut" for="rulerHeight"></output>
+    </div>
+  </fieldset>
+
+  <footer>
+    <label class="check" id="siteRow" hidden>
+      <input type="checkbox" id="site">
+      <span id="siteLabel"></span>
+    </label>
+    <button type="button" id="reset">Reset to defaults</button>
+  </footer>
+
+  <script src="../shared/defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
